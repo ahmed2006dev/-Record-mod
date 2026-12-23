@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "record",
+  "version": "0.1.0",
+  "name": "record",
+  "authors": ["SIGMAxox"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.sigmaxox.record.RecordClient"] },
+  "depends": { "minecraft": "26.2", "fabric-api": "*", "flashback": "*" }
+}
