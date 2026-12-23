@@ -6,8 +6,12 @@ group = 'com.sigmaxox'
 version = '0.1.0'
 
 repositories {
+    maven {
+        url = 'https://libraries.minecraft.net/'
+        metadataSources { mavenPom(); artifact() }
+    }
+    maven { url = 'https://maven.fabricmc.net/' }
     mavenCentral()
-    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
 }
 
 dependencies {
