@@ -12,13 +12,14 @@ repositories {
     }
     maven { url = 'https://maven.fabricmc.net/' }
     mavenCentral()
+    maven { url = 'https://api.modrinth.com/maven' }
 }
 
 dependencies {
     minecraft 'com.mojang:minecraft:26.2'
     implementation 'net.fabricmc:fabric-loader:0.19.3'
     implementation 'net.fabricmc.fabric-api:fabric-api:0.160.0+26.2'
-    // Flashback 0.43.4 (26.2) - compile only, never bundled
+    // Flashback for 26.2 - compile only, never bundled
     compileOnly 'maven.modrinth:flashback:h6FH7iAC'
     compileOnly 'com.moulberry:lattice:2.3.0'
 }
